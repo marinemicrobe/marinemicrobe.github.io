@@ -632,3 +632,11 @@ ul.sponsors {
 	color: #8F8F8F;
 	font-size: 11px;
 }
+
+/* Frame Shawn's portrait to match the other profile thumbnails. */
+.thumbnail > img.postdoctoral-photo {
+    width: 100%;
+    aspect-ratio: 1.07;
+    object-fit: cover;
+    object-position: center top;
+}
